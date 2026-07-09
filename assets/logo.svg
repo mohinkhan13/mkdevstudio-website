@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" fill="none">
+  <defs>
+    <linearGradient id="logo-gradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#6366f1" />
+      <stop offset="50%" stop-color="#4f46e5" />
+      <stop offset="100%" stop-color="#10b981" />
+    </linearGradient>
+  </defs>
+  <!-- Background -->
+  <rect width="512" height="512" rx="128" fill="url(#logo-gradient)" />
+  <!-- Monogram M & K -->
+  <path d="M106 370V142L186 250L266 142V370" stroke="#ffffff" stroke-width="36" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M326 142V370M326 256L406 142M326 256L406 370" stroke="#ffffff" stroke-width="36" stroke-linecap="round" stroke-linejoin="round" />
+</svg>

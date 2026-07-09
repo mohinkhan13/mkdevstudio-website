@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" fill="none">
+  <defs>
+    <linearGradient id="misbaha-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0ea5e9" />
+      <stop offset="100%" stop-color="#10b981" />
+    </linearGradient>
+    <filter id="glow" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="8" stdDeviation="12" flood-color="#10b981" flood-opacity="0.3"/>
+    </filter>
+  </defs>
+  <!-- Background -->
+  <rect width="512" height="512" rx="128" fill="url(#misbaha-grad)" />
+  <!-- Bead ring -->
+  <circle cx="256" cy="236" r="110" stroke="#ffffff" stroke-width="12" stroke-dasharray="1 30" stroke-linecap="round" filter="url(#glow)" />
+  <!-- Center counter display visual -->
+  <rect x="186" y="210" width="140" height="52" rx="12" fill="#ffffff" fill-opacity="0.2" />
+  <text x="256" y="246" fill="#ffffff" font-family="system-ui, -apple-system, sans-serif" font-size="32" font-weight="bold" text-anchor="middle" letter-spacing="2">0033</text>
+  <!-- Tassel details at the bottom of the ring -->
+  <path d="M256 346v36m-12 12h24" stroke="#ffffff" stroke-width="12" stroke-linecap="round" />
+  <circle cx="256" cy="346" r="12" fill="#ffffff" />
+</svg>

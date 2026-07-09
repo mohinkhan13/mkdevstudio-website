@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" fill="none">
+  <defs>
+    <linearGradient id="yatri-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#6366f1" />
+      <stop offset="100%" stop-color="#f43f5e" />
+    </linearGradient>
+    <filter id="yatri-glow" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="8" stdDeviation="12" flood-color="#f43f5e" flood-opacity="0.3"/>
+    </filter>
+  </defs>
+  <!-- Background -->
+  <rect width="512" height="512" rx="128" fill="url(#yatri-grad)" />
+  <!-- Map Pin / Location Pin Shape -->
+  <path d="M256 120c-55.23 0-100 44.77-100 100 0 70 100 172 100 172s100-102 100-172c0-55.23-44.77-100-100-100z" fill="#ffffff" fill-opacity="0.2" stroke="#ffffff" stroke-width="12" stroke-linejoin="round" filter="url(#yatri-glow)" />
+  <!-- Inner Circle for Map Pin -->
+  <circle cx="256" cy="220" r="32" fill="#ffffff" />
+  <!-- Alarm waves surrounding pin -->
+  <path d="M120 220a136 136 0 0140-96m192 0a136 136 0 0140 96" stroke="#ffffff" stroke-width="12" stroke-linecap="round" />
+  <!-- Pulse effect below -->
+  <ellipse cx="256" cy="410" rx="40" ry="10" fill="#ffffff" fill-opacity="0.3" />
+</svg>
