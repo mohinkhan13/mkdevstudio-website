@@ -4,8 +4,8 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Privacy Policy - Misbaha: Digital Tasbih | MK Dev Studio</title>
-  <meta name="description" content="Official Privacy Policy for Misbaha: Digital Tasbih. Learn how we safeguard your privacy using local storage and our integrations with Google AdMob.">
-  <meta name="keywords" content="Misbaha, Privacy Policy, Tasbih counter, MK Dev Studio, local data safety, AdMob tracker disclosure">
+  <meta name="description" content="Official Privacy Policy for Misbaha: Digital Tasbih. Disclosing data safety, Firebase Analytics, Crashlytics, AdMob, and Advertising ID usage.">
+  <meta name="keywords" content="Misbaha, Privacy Policy, Tasbih counter, MK Dev Studio, Firebase Analytics, Crashlytics, AdMob, Advertising ID, Google Play Data Safety">
   
   <link rel="icon" type="image/svg+xml" href="../assets/logo.svg">
   
@@ -116,6 +116,15 @@
     a:hover {
       color: var(--accent-primary-hover);
       text-decoration: underline;
+    }
+
+    mark.new-addition {
+      background-color: rgba(99, 102, 241, 0.18);
+      color: inherit;
+      padding: 2px 6px;
+      border-radius: 4px;
+      border-left: 3px solid var(--accent-primary);
+      display: inline-block;
     }
 
     /* --- Accessibility Skip Link --- */
@@ -463,12 +472,13 @@
           <li class="toc-item"><a href="#stored-locally" class="toc-link">3. Information Stored Locally</a></li>
           <li class="toc-item"><a href="#backup-restore" class="toc-link">4. Backup &amp; Restore</a></li>
           <li class="toc-item"><a href="#advertisements" class="toc-link">5. Advertisements</a></li>
-          <li class="toc-item"><a href="#fonts" class="toc-link">6. Google Fonts</a></li>
-          <li class="toc-item"><a href="#third-party" class="toc-link">7. Third Party Services</a></li>
-          <li class="toc-item"><a href="#data-security" class="toc-link">8. Data Security</a></li>
-          <li class="toc-item"><a href="#children" class="toc-link">9. Children's Privacy</a></li>
-          <li class="toc-item"><a href="#changes" class="toc-link">10. Policy Changes</a></li>
-          <li class="toc-item"><a href="#contact" class="toc-link">11. Contact Us</a></li>
+          <li class="toc-item"><a href="#analytics-diagnostics" class="toc-link">6. App Analytics &amp; Crash Diagnostics</a></li>
+          <li class="toc-item"><a href="#fonts" class="toc-link">7. Google Fonts</a></li>
+          <li class="toc-item"><a href="#third-party" class="toc-link">8. Third Party Services</a></li>
+          <li class="toc-item"><a href="#data-security" class="toc-link">9. Data Security</a></li>
+          <li class="toc-item"><a href="#children" class="toc-link">10. Children's Privacy</a></li>
+          <li class="toc-item"><a href="#changes" class="toc-link">11. Policy Changes</a></li>
+          <li class="toc-item"><a href="#contact" class="toc-link">12. Contact Us</a></li>
         </ul>
       </nav>
 
@@ -478,7 +488,7 @@
           <h1>Privacy Policy</h1>
           <p style="font-size: 1.25rem; font-weight: 500; margin-bottom: 1rem; color: var(--accent-secondary);">Misbaha: Digital Tasbih</p>
           <div class="doc-meta">
-            <span><strong>Last Updated:</strong> July 9, 2026</span>
+            <span><strong>Last Updated:</strong> August 5, 2026</span>
             <span><strong>Developer:</strong> MK Dev Studio</span>
           </div>
         </header>
@@ -502,9 +512,8 @@
             <li><strong>No Location Access:</strong> The Application does not track your location. Location services and geofencing APIs are not accessed or requested.</li>
             <li><strong>No Hardware Access:</strong> The app does not access your device's camera, microphone, photo libraries, or media folders.</li>
             <li><strong>No Contacts Access:</strong> We do not access your contacts list or phone book.</li>
+            <li><mark class="new-addition"><strong>No Financial or Health Data:</strong> We do not request or collect any credit card details, payment data, financial records, or personal health metrics.</mark></li>
             <li><strong>No Notification Alerts:</strong> The Application does not use or configure local or push notifications.</li>
-            <li><strong>No Analytics or Tracking:</strong> There are no behaviors-tracking SDKs or analytics services integrated into the app. We do not log how you interact with the interface.</li>
-            <li><strong>No Crash Reporting:</strong> The Application does not utilize crash logging, error monitoring, or reporting software.</li>
             <li><strong>No Backend Server or API Calls:</strong> We do not run a custom server. The application code is completely self-contained and makes no network requests or API calls to any remote server or database host.</li>
           </ul>
         </section>
@@ -535,7 +544,7 @@
 
         <!-- 5. Advertisements (Google AdMob) -->
         <section id="advertisements">
-          <h2>5. Advertisements (Google AdMob)</h2>
+          <h2>5. Advertisements (Google AdMob &amp; Advertising ID)</h2>
           <p>To support the development and maintenance of the Application, we display advertisements served through the <strong>Google Mobile Ads (AdMob) SDK</strong>. Ads appear in the following formats:</p>
           <ul>
             <li><strong>Banner Ads:</strong> Small banner advertisements displayed at the bottom of various screens.</li>
@@ -544,49 +553,65 @@
           </ul>
           <h3>Data Shared with Google AdMob</h3>
           <p>To request and render ads, the Google Mobile Ads SDK requires access to the internet and checks network availability. In doing so, the SDK automatically accesses your device's <strong>Android Advertising ID, device hardware model, IP address, and ad interaction metrics</strong>. This information is sent directly to Google's servers to serve relevant ads, monitor ad performance, and prevent fraud. This process is governed by Google's Privacy Policies.</p>
+          <p><mark class="new-addition">Google Play Services components facilitate ad delivery, secure SDK operations, and verify device compatibility.</mark></p>
         </section>
 
-        <!-- 6. Google Fonts -->
+        <!-- 6. App Analytics & Crash Diagnostics -->
+        <section id="analytics-diagnostics">
+          <h2>6. App Analytics &amp; Crash Diagnostics (Firebase)</h2>
+          <p><mark class="new-addition">To ensure application stability, diagnose technical errors, and understand overall app performance, the Application integrates Google Firebase services.</mark></p>
+          
+          <h3>Firebase Analytics</h3>
+          <p><mark class="new-addition">We use Firebase Analytics to understand user engagement and app usage trends in an aggregated, non-personally identifiable manner.</mark> <mark class="new-addition">Firebase Analytics collects app interaction data, feature usage events, device model information, system version details, and anonymized device identifiers (including the Android Advertising ID).</mark> <mark class="new-addition">This information helps us optimize app features, design improvements, and performance without linking activities to individual personal identities.</mark></p>
+
+          <h3>Firebase Crashlytics</h3>
+          <p><mark class="new-addition">We use Firebase Crashlytics to monitor, diagnose, and resolve application crashes and stability issues.</mark> <mark class="new-addition">When an unexpected crash or system error occurs, Firebase Crashlytics automatically collects diagnostic information including crash stack traces, device hardware state at the moment of the crash, operating system version, and unique installation diagnostics.</mark> <mark class="new-addition">Crash logs do not contain your personal zikr records or personal identifying data and are strictly used to fix bugs and improve reliability.</mark></p>
+        </section>
+
+        <!-- 7. Google Fonts -->
         <section id="fonts">
-          <h2>6. Google Fonts</h2>
+          <h2>7. Google Fonts</h2>
           <p>The Application uses the Google Fonts library to display clean and readable typography. Rather than bundling large font files directly inside the app, the app downloads them from Google Fonts servers when needed and caches them locally on your device.</p>
           <p>During this download process, the app makes a network connection to Google's font servers. Consequently, Google's servers receive standard web request information, such as your IP address and device hardware details, in order to deliver the requested font assets.</p>
         </section>
 
-        <!-- 7. Third Party Services -->
+        <!-- 8. Third Party Services -->
         <section id="third-party">
-          <h2>7. Third Party Services</h2>
-          <p>The only third-party services integrated into the Application that connect to the internet are:</p>
+          <h2>8. Third Party Services</h2>
+          <p>The third-party services integrated into the Application that may process diagnostic, advertising, or layout data over the internet are:</p>
           <ol>
-            <li><strong>Google AdMob (Google Mobile Ads SDK)</strong>: Connects to Google servers to load advertising media and transmits device identifiers, hardware models, IP addresses, and interaction metrics.</li>
+            <li><strong>Google Mobile Ads (AdMob)</strong>: Connects to Google servers to load advertising media and processes Advertising IDs, hardware models, IP addresses, and ad interaction metrics.</li>
+            <li><mark class="new-addition"><strong>Firebase Analytics (Google LLC)</strong>: Processes anonymized app interaction events, feature usage analytics, and device identifiers to provide aggregated usage insights.</mark></li>
+            <li><mark class="new-addition"><strong>Firebase Crashlytics (Google LLC)</strong>: Collects crash stack traces, diagnostic logs, and device environment state during application errors to help diagnose bugs.</mark></li>
+            <li><mark class="new-addition"><strong>Google Play Services (Google LLC)</strong>: Provides essential background infrastructure, security APIs, and core platform capabilities supporting Google SDK integrations.</mark></li>
             <li><strong>Google Fonts SDK</strong>: Establishes temporary connections to Google Fonts repositories to download text font styles.</li>
           </ol>
-          <p>We do not share your prayer logs, counters, custom zikrs, or settings with these or any other third parties. We recommend reading Google's Privacy Policy to learn more about how they manage information received through their SDKs:</p>
-          <p><a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google Privacy &amp; Terms Policy</a></p>
+          <p>We do not share your prayer logs, counters, custom zikrs, or settings with these or any other third parties. We recommend reading Google's Privacy Policies to learn more about how Google handles data collected through its SDKs:</p>
+          <p><a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google Privacy &amp; Terms Policy</a> | <a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener noreferrer">Firebase Privacy &amp; Security Documentation</a></p>
         </section>
 
-        <!-- 8. Data Security -->
+        <!-- 9. Data Security -->
         <section id="data-security">
-          <h2>8. Data Security</h2>
-          <p>Because your counts and settings are stored locally on your device, their security depends on the physical security of your phone and the security configurations of your operating system. Since we do not store this data on our servers, we cannot recover or retrieve your data if your device is lost, stolen, or damaged.</p>
+          <h2>9. Data Security</h2>
+          <p>Because your counts and settings are stored locally on your device, their security depends on the physical security of your phone and the security configurations of your operating system. <mark class="new-addition">All network transmissions conducted by integrated Google SDKs (such as AdMob, Firebase Analytics, and Firebase Crashlytics) are encrypted in transit using industry-standard HTTPS protocol.</mark></p>
           <p>Please note that exported backup files are saved in an unencrypted format. We recommend storing your exported files in a secure location to protect your data privacy.</p>
         </section>
 
-        <!-- 9. Children's Privacy -->
+        <!-- 10. Children's Privacy -->
         <section id="children">
-          <h2>9. Children's Privacy</h2>
-          <p>Our Application does not collect or request personal information, and we do not knowingly process personal data from children. However, the integrated third-party Google AdMob SDK may collect device identifiers and interaction data as part of ad serving, which is managed in accordance with Google's child safety advertising guidelines.</p>
+          <h2>10. Children's Privacy</h2>
+          <p>Our Application does not collect or request personal information, and we do not knowingly process personal data from children. <mark class="new-addition">However, integrated third-party SDKs (including Google AdMob and Firebase services) may collect anonymized device identifiers, analytics events, and diagnostic logs in accordance with Google's child safety advertising policies and Google Play Families guidelines.</mark></p>
         </section>
 
-        <!-- 10. Changes to this Privacy Policy -->
+        <!-- 11. Changes to this Privacy Policy -->
         <section id="changes">
-          <h2>10. Changes to this Privacy Policy</h2>
+          <h2>11. Changes to this Privacy Policy</h2>
           <p>We may update this Privacy Policy from time to time. Any changes will be posted on this page with the revised "Last Updated" date at the top. We encourage you to review this policy periodically to stay informed about how we protect your privacy.</p>
         </section>
 
-        <!-- 11. Contact Us -->
+        <!-- 12. Contact Us -->
         <section id="contact">
-          <h2>11. Contact Us</h2>
+          <h2>12. Contact Us</h2>
           <p>If you have any questions, suggestions, or feedback regarding our privacy policy or practices, please get in touch with us:</p>
           <p>
             <strong>Developer:</strong> MK Dev Studio<br>
